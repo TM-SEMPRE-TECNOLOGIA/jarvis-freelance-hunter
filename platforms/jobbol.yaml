@@ -1,0 +1,8 @@
+# Jobbol
+
+url: "https://www.jobbol.com.br"
+login_required: false
+search_path: "/vagas?q={keyword}&modalidade=remoto"
+filters:
+  type: "remote"
+  period: "recent"

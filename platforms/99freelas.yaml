@@ -1,0 +1,13 @@
+# 99Freelas
+
+url: "https://www.99freelas.com.br"
+login_required: true
+search_path: "/projects/search?q={keyword}"
+categories:
+  - "programacao-e-tecnologia"
+  - "automacao"
+  - "engenharia"
+filters:
+  min_value: 50
+  currency: BRL
+  type: "fixed"

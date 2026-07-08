@@ -1,0 +1,13 @@
+# Fiverr
+
+url: "https://www.fiverr.com"
+login_required: true
+search_path: "/search/gigs?query={keyword}&source=top-bar"
+categories:
+  - "programming-tech"
+  - "data"
+  - "engineering"
+filters:
+  min_value: 5
+  currency: USD
+  type: "gig"

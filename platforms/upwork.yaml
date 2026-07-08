@@ -1,0 +1,14 @@
+# Upwork
+
+url: "https://www.upwork.com"
+login_required: true
+search_path: "/nx/search/jobs?q={keyword}&contract_type=hourly,fixed"
+categories:
+  - "web-mobile-software-dev"
+  - "data-science-analytics"
+  - "engineering-architecture"
+filters:
+  min_value: 10
+  currency: USD
+  type: "both"
+  budget_min_usd: 10

@@ -1,0 +1,13 @@
+# Workana
+
+url: "https://www.workana.com"
+login_required: true
+search_path: "/jobs?keyword={keyword}&category=it-programming"
+categories:
+  - "it-programming"
+  - "engineering-architecture"
+  - "automation"
+filters:
+  min_value: 50
+  currency: BRL
+  type: "fixed"

@@ -1,0 +1,14 @@
+# GetNinjas
+
+url: "https://www.getninjas.com.br"
+login_required: true
+search_path: "/orcamento/{category}"
+categories:
+  - "informatica-e-tecnologia"
+  - "servicos-domesticos"
+  - "engenharia"
+subcategories:
+  - "desenvolvimento-de-sites"
+  - "automacao-residencial"
+  - "manutencao-de-computador"
+  - "planilhas"

@@ -1,0 +1,8 @@
+# Indeed Brasil
+
+url: "https://br.indeed.com"
+login_required: false
+search_path: "/vagas?q={keyword}&l=remoto&from=searchOnHP"
+filters:
+  type: "remote"
+  period: "last_7_days"
